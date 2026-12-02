@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2048 Classic</string>
+
+    <!-- 2048 Game UI -->
+    <string name="game_title">2048</string>
+    <string name="initial_score">0</string>
+    <string name="label_score">SKOR</string>
+    <string name="label_best">TERBAIK</string>
+    <string name="action_restart">Ulang</string>
+    <string name="cd_restart">Ulang permainan</string>
+    <string name="game_over_title">Permainan Selesai</string>
+    <string name="game_won_title">2048 Tercapai!</string>
+    <string name="action_continue">Lanjut</string>
+    <string name="action_play_again">Main Lagi</string>
+
+    <!-- Vault UI -->
+    <string name="hint_vault_label">Untuk apa? (cth: IG, BCA, WiFi)</string>
+    <string name="hint_vault_password">Password</string>
+    <string name="hint_vault_search">Cari...</string>
+    <string name="action_save">Simpan</string>
+    <string name="toast_copied">Disalin</string>
+    <string name="masked_password">••••••••</string>
+    <string name="vault_empty">Belum ada catatan tersimpan</string>
+    <string name="vault_search_empty">Tidak ada hasil cocok</string>
+    <string name="vault_corrupt_reset">Catatan lama rusak, dimulai ulang</string>
+    <string name="error_empty_label">Isi keterangan dulu</string>
+    <string name="error_empty_password">Isi password dulu</string>
+    <string name="error_save_failed">Gagal menyimpan data</string>
+    <string name="error_load_failed">Gagal membuka data</string>
+    <string name="dialog_edit_title">Edit entri</string>
+    <string name="dialog_delete_title">Hapus entri?</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_cancel">Batal</string>
+    <string name="cd_toggle_password">Tampilkan atau sembunyikan password</string>
+    <string name="cd_delete_entry">Hapus entri</string>
+</resources>
